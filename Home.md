@@ -1,1 +1,1 @@
-Welcome to the Necrofy wiki!
+Please visit https://wiki.zamnhacking.net/
